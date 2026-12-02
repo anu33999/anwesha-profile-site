@@ -12,11 +12,7 @@ const CURATED = {
     pts: ['Directory of 276 NGOs across Hyderabad and Secunderabad', '7-stage audit pipeline with a cited source for every finding', 'Outreach CRM, Leaflet map of who has been contacted, Excel and PDF exports'],
     live: 'https://ngo-crm-new.vercel.app'
   },
-  'aurelius-radar': {
-    title: 'Aurelius Radar', kind: 'WEB APP', file: 'aurelius-radar.tsx',
-    desc: 'Client intelligence for Kreatif Atelier with two engines: a deep commercial audit of any brand\'s site, tracking, SEO and socials, and a social intent radar that finds founders publicly asking for agency, developer or growth help.',
-    pts: ['Ranks revenue gaps and matches them to agency services', 'AI or rule-based classifier keeps only real buyers', 'Client CRM, pipeline and global map, with no seed or demo data']
-  },
+  'conare-site': { title: 'CONARE', kind: 'CONCEPT', file: 'conare-site.tsx' },
   'kreatif-growth-hq': {
     title: 'Kreatif Growth HQ', kind: 'WEB APP', file: 'growth-hq.tsx',
     desc: 'The agency\'s content, creative and client-growth operating system: plan, produce, publish and measure content for Instagram, LinkedIn, Facebook and YouTube, and run lead generation, all in one app.',
@@ -35,7 +31,11 @@ const CURATED = {
     live: 'https://www.mahanandipipes.com'
   },
   'helping-hand-foundation-website': { title: 'Helping Hand Foundation', kind: 'CONCEPT', file: 'hhf-site.tsx', live: 'https://hhfdemoupdated.vercel.app' },
-  'conare-site': { title: 'CONARE', kind: 'CONCEPT', file: 'conare-site.tsx' },
+  'aurelius-radar': {
+    title: 'Aurelius Radar', kind: 'WEB APP', file: 'aurelius-radar.tsx',
+    desc: 'Client intelligence for Kreatif Atelier with two engines: a deep commercial audit of any brand\'s site, tracking, SEO and socials, and a social intent radar that finds founders publicly asking for agency, developer or growth help.',
+    pts: ['Ranks revenue gaps and matches them to agency services', 'AI or rule-based classifier keeps only real buyers', 'Client CRM, pipeline and global map, with no seed or demo data']
+  },
   'fake-news-bert': {
     title: 'Fake News Classifier (BERT)', kind: 'ML', file: 'fake_news_bert.py',
     desc: 'Fine-tuned bert-base-uncased to tell fake from real political statements in the LIAR dataset (12.8k PolitiFact claims), and compared it with a majority-class baseline and TF-IDF + logistic regression.',
