@@ -36,6 +36,13 @@ const CURATED = {
     desc: 'Client intelligence for Kreatif Atelier with two engines: a deep commercial audit of any brand\'s site, tracking, SEO and socials, and a social intent radar that finds founders publicly asking for agency, developer or growth help.',
     pts: ['Ranks revenue gaps and matches them to agency services', 'AI or rule-based classifier keeps only real buyers', 'Client CRM, pipeline and global map, with no seed or demo data']
   },
+  'leadpulse-analytics': {
+    title: 'LeadPulse Analytics', kind: 'WEB APP', file: 'leadpulse.js',
+    desc: 'Analytics dashboard for a real-estate lead pipeline. It tracks where leads come from, how they move through an 8-stage funnel, how AI replies (Gemini) compare with human agents, and what the AI costs per lead.',
+    pts: ['Demo runs on about 34k generated leads covering 2 years', 'Filters, saved segments, period comparison, CSV export and a query API', 'Ingest endpoint for real leads, Postgres (Neon) storage, realtime view refreshed every 30s'],
+    stack: ['Node.js', 'JavaScript', 'Chart.js', 'PostgreSQL'],
+    live: 'https://leadpulse-analytics-psi.vercel.app'
+  },
   'fake-news-bert': {
     title: 'Fake News Classifier (BERT)', kind: 'ML', file: 'fake_news_bert.py',
     desc: 'Fine-tuned bert-base-uncased to tell fake from real political statements in the LIAR dataset (12.8k PolitiFact claims), and compared it with a majority-class baseline and TF-IDF + logistic regression.',
