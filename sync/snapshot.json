@@ -19,7 +19,7 @@
     "conare-site": {
       "pushed_at": "2026-11-17T11:25:17Z",
       "homepage": "https://conare-site.vercel.app",
-      "description": "CONARE website design concept by Kreatif Atelier (not the official site)"
+      "description": "CONARE website design concept (not the official site)"
     },
     "crwds-website": {
       "pushed_at": "2026-11-14T05:16:20Z",
@@ -51,7 +51,7 @@
       "homepage": "https://helpinghandshumanitydemo.vercel.app",
       "description": ""
     },
-    "kreatif-growth-hq": {
+    "growth-hq": {
       "pushed_at": "2026-11-14T05:16:51Z",
       "homepage": "",
       "description": ""
@@ -75,9 +75,9 @@
   "linkedin_projects": [
     "LeadPulse Analytics: Real-Estate Lead and AI Dashboard",
     "Fake News Classifier (BERT)",
-    "Kreatif Growth HQ: Content and Client Growth OS",
+    "Growth HQ: Content and Client Growth OS",
     "Personal Portfolio and Hire CRM (anweshamulge.com)",
-    "Aurelius Radar: Client Intelligence for Kreatif Atelier",
+    "Aurelius Radar: Client Intelligence for a Digital Agency",
     "NGO Website Concepts: HHF, CONARE, Helping Hands Humanity, Agape India, CRWDS, Don Bosco",
     "Mahanandi Pipes Company Website",
     "NGO Intelligence and Outreach CRM"
@@ -102,6 +102,6 @@
     "mahanandipipes-main"
   ],
   "private_repos": [
-    "kreatif-ngo-platform"
+    "ngo-outreach-crm"
   ]
 }

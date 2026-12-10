@@ -6,15 +6,15 @@ const USER = process.env.GITHUB_USER || 'anu33999';
 // Hand-written copy for repos that deserve a better pitch than their README.
 // Anything not listed here is still shown, described from its own README.
 const CURATED = {
-  'kreatif-ngo-platform': {
+  'ngo-outreach-crm': {
     title: 'NGO Intelligence and Outreach CRM', kind: 'WEB APP', file: 'ngo-crm.tsx',
-    desc: 'A research and outreach platform built for Kreatif Atelier. It looks up an NGO from public sources, audits its website and social presence, and drafts outreach for a person to review. Nothing is sent automatically.',
+    desc: 'A research and outreach platform built for a digital studio. It looks up an NGO from public sources, audits its website and social presence, and drafts outreach for a person to review. Nothing is sent automatically.',
     pts: ['Directory of 276 NGOs across Hyderabad and Secunderabad', '7-stage audit pipeline with a cited source for every finding', 'Outreach CRM, Leaflet map of who has been contacted, Excel and PDF exports'],
     live: 'https://ngo-crm-new.vercel.app'
   },
   'conare-site': { title: 'CONARE', kind: 'CONCEPT', file: 'conare-site.tsx' },
-  'kreatif-growth-hq': {
-    title: 'Kreatif Growth HQ', kind: 'WEB APP', file: 'growth-hq.tsx',
+  'growth-hq': {
+    title: 'Growth HQ', kind: 'WEB APP', file: 'growth-hq.tsx',
     desc: 'The agency\'s content, creative and client-growth operating system: plan, produce, publish and measure content for Instagram, LinkedIn, Facebook and YouTube, and run lead generation, all in one app.',
     pts: ['Works offline with data stored in the browser (IndexedDB)', 'Checklists and guided workflows for every post', 'No server and no API keys needed']
   },
@@ -33,7 +33,7 @@ const CURATED = {
   'helping-hand-foundation-website': { title: 'Helping Hand Foundation', kind: 'CONCEPT', file: 'hhf-site.tsx', live: 'https://hhfdemoupdated.vercel.app' },
   'aurelius-radar': {
     title: 'Aurelius Radar', kind: 'WEB APP', file: 'aurelius-radar.tsx',
-    desc: 'Client intelligence for Kreatif Atelier with two engines: a deep commercial audit of any brand\'s site, tracking, SEO and socials, and a social intent radar that finds founders publicly asking for agency, developer or growth help.',
+    desc: 'Client intelligence for a digital agency, with two engines: a deep commercial audit of any brand\'s site, tracking, SEO and socials, and a social intent radar that finds founders publicly asking for agency, developer or growth help.',
     pts: ['Ranks revenue gaps and matches them to agency services', 'AI or rule-based classifier keeps only real buyers', 'Client CRM, pipeline and global map, with no seed or demo data']
   },
   'leadpulse-analytics': {
@@ -129,14 +129,14 @@ async function build() {
       title: cur.title || auto.title || repo.name.replace(/[-_]/g, ' '),
       kind: cur.kind || (concept ? 'CONCEPT' : 'PROJECT'),
       desc: cur.desc || repo.description || auto.desc || 'Project on GitHub.',
-      pts: cur.pts || (concept ? ['Design concept prepared by Kreatif Atelier to pitch to the organisation'] : []),
+      pts: cur.pts || (concept ? ['Design concept I prepared to pitch to the organisation'] : []),
       stack: cur.stack || stackFrom(pkg, repo.language),
       links,
       updated: repo.pushed_at
     };
   }));
   // Private repos the feed can't read but should still show (live demo only, no code link).
-  const PRIVATE_SHOWCASE = ['kreatif-ngo-platform'];
+  const PRIVATE_SHOWCASE = ['ngo-outreach-crm'];
   for (const name of PRIVATE_SHOWCASE) {
     const cur = CURATED[name];
     if (!cur || items.some((x) => x.repo === name)) continue;
