@@ -1,60 +1,65 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "repos": {
     "agape-india-website": {
-      "pushed_at": "2026-11-14T05:17:24Z",
+      "pushed_at": "2026-12-10T09:45:03Z",
       "homepage": "https://agape-demo-website.vercel.app",
-      "description": ""
+      "description": null
     },
     "anwesha-profile-site": {
-      "pushed_at": "2026-12-08T09:25:27Z",
+      "pushed_at": "2026-12-10T10:40:14Z",
       "homepage": "https://anweshamulge.com",
-      "description": ""
+      "description": null
     },
     "aurelius-radar": {
-      "pushed_at": "2026-12-02T18:54:30Z",
+      "pushed_at": "2026-12-10T09:46:18Z",
       "homepage": "https://aurelius-radar.vercel.app",
-      "description": ""
+      "description": null
     },
     "conare-site": {
-      "pushed_at": "2026-11-17T11:25:17Z",
+      "pushed_at": "2026-12-10T09:45:05Z",
       "homepage": "https://conare-site.vercel.app",
       "description": "CONARE website design concept (not the official site)"
     },
     "crwds-website": {
-      "pushed_at": "2026-11-14T05:16:20Z",
-      "homepage": "",
-      "description": ""
+      "pushed_at": "2026-12-10T09:45:07Z",
+      "homepage": null,
+      "description": null
     },
     "dl-exam-prep": {
       "pushed_at": "2026-11-13T17:34:46Z",
-      "homepage": "",
-      "description": ""
+      "homepage": null,
+      "description": null
     },
     "donbosco-south-asia": {
       "pushed_at": "2026-11-14T05:15:48Z",
-      "homepage": "",
-      "description": ""
+      "homepage": null,
+      "description": null
     },
     "fake-news-bert": {
       "pushed_at": "2026-11-13T17:36:26Z",
-      "homepage": "",
-      "description": ""
+      "homepage": null,
+      "description": null
     },
-    "helping-hand-foundation-website": {
-      "pushed_at": "2026-11-14T05:18:59Z",
-      "homepage": "https://hhfdemoupdated.vercel.app",
-      "description": ""
-    },
-    "helping-hands-website": {
-      "pushed_at": "2026-11-14T05:17:56Z",
-      "homepage": "https://helpinghandshumanitydemo.vercel.app",
-      "description": ""
+    "finledger": {
+      "pushed_at": "2026-12-10T12:56:44Z",
+      "homepage": null,
+      "description": "Invoicing, bank reconciliation and GST reporting for Indian businesses"
     },
     "growth-hq": {
-      "pushed_at": "2026-11-14T05:16:51Z",
-      "homepage": "",
-      "description": ""
+      "pushed_at": "2026-12-10T09:52:11Z",
+      "homepage": null,
+      "description": null
+    },
+    "helping-hand-foundation-website": {
+      "pushed_at": "2026-12-10T09:45:10Z",
+      "homepage": "https://hhfdemoupdated.vercel.app",
+      "description": null
+    },
+    "helping-hands-website": {
+      "pushed_at": "2026-12-10T09:45:12Z",
+      "homepage": "https://helpinghandshumanitydemo.vercel.app",
+      "description": null
     },
     "leadpulse-analytics": {
       "pushed_at": "2026-12-08T13:08:53Z",
@@ -62,17 +67,18 @@
       "description": "Real-estate lead & AI (Gemini) analytics dashboard \u2013 Plausible-style"
     },
     "linkedin-visuals": {
-      "pushed_at": "2026-11-13T17:38:33Z",
-      "homepage": "",
-      "description": ""
+      "pushed_at": "2026-12-10T11:06:06Z",
+      "homepage": null,
+      "description": null
     },
     "pipes": {
       "pushed_at": "2026-06-22T20:43:56Z",
       "homepage": "https://mahanandipipes.com",
-      "description": ""
+      "description": null
     }
   },
   "linkedin_projects": [
+    "FinLedger: Invoicing, Bank Reconciliation and GST",
     "LeadPulse Analytics: Real-Estate Lead and AI Dashboard",
     "Fake News Classifier (BERT)",
     "Growth HQ: Content and Client Growth OS",
@@ -83,17 +89,16 @@
     "NGO Intelligence and Outreach CRM"
   ],
   "vercel_projects": [
-    "leadpulse-analytics",
-    "nlp-exam-system",
-    "dl-exam-system",
     "anwesha-mulge",
-    "conare-site",
-    "hhfdemoupdated",
-    "helping.hands",
-    "agape.website",
     "ngo-crm-new",
     "aurelius-radar",
-    "hhfdemo",
+    "helping.hands",
+    "hhfdemoupdated",
+    "conare-site",
+    "agape.website",
+    "leadpulse-analytics",
+    "dl-exam-system",
+    "nlp-exam-system",
     "ngo-crm-new-vnra",
     "ashraya-crm-b7x8",
     "ashraya-crm-bpda",
