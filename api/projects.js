@@ -43,6 +43,13 @@ const CURATED = {
     stack: ['Node.js', 'JavaScript', 'Chart.js', 'PostgreSQL'],
     live: 'https://leadpulse-analytics-psi.vercel.app'
   },
+  'finledger': {
+    title: 'FinLedger', kind: 'WEB APP', file: 'finledger.ts',
+    desc: 'Invoicing, bank reconciliation and GST reporting for Indian businesses. One double-entry ledger drives accounts, invoices, bank statements and GST, and every payment or reconciliation is saved in a single database transaction.',
+    pts: ['CGST/SGST/UTGST/IGST split per line with decimal arithmetic, rounded half-up to the paisa', 'Imports bank statements from CSV, XLSX and PDF and matches each line to invoices, payments or charges', '4 server-checked roles, period locking, audit log and 37 unit and workflow tests'],
+    stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'Drizzle ORM'],
+    live: null
+  },
   'fake-news-bert': {
     title: 'Fake News Classifier (BERT)', kind: 'ML', file: 'fake_news_bert.py',
     desc: 'Fine-tuned bert-base-uncased to tell fake from real political statements in the LIAR dataset (12.8k PolitiFact claims), and compared it with a majority-class baseline and TF-IDF + logistic regression.',
