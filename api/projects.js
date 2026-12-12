@@ -46,7 +46,7 @@ const CURATED = {
   'finledger': {
     title: 'FinLedger', kind: 'WEB APP', file: 'finledger.ts',
     desc: 'Invoicing, bank reconciliation and GST reporting for Indian businesses. One double-entry ledger drives accounts, invoices, bank statements and GST, and every payment or reconciliation is saved in a single database transaction.',
-    pts: ['CGST/SGST/UTGST/IGST split per line with decimal arithmetic, rounded half-up to the paisa', 'Imports bank statements from CSV, XLSX and PDF and matches each line to invoices, payments or charges', '4 server-checked roles, period locking, audit log and 37 unit and workflow tests'],
+    pts: ['CGST/SGST/UTGST/IGST split per line with decimal arithmetic, rounded half-up to the paisa', 'Imports bank statements from CSV, XLSX, PDF, scanned PDFs and photos (OCR) and matches each line to invoices, payments or charges', '4 server-checked roles, period locking, audit log and 60+ unit and workflow tests'],
     stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'Drizzle ORM'],
     live: null
   },
