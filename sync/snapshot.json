@@ -1,77 +1,92 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "repos": {
     "agape-india-website": {
+      "name": "agape-india-website",
       "pushed_at": "2026-12-10T09:45:03Z",
       "homepage": "https://agape-demo-website.vercel.app",
       "description": null
     },
     "anwesha-profile-site": {
-      "pushed_at": "2026-12-10T10:40:14Z",
+      "name": "anwesha-profile-site",
+      "pushed_at": "2026-12-11T04:38:22Z",
       "homepage": "https://anweshamulge.com",
       "description": null
     },
     "aurelius-radar": {
+      "name": "aurelius-radar",
       "pushed_at": "2026-12-10T09:46:18Z",
       "homepage": "https://aurelius-radar.vercel.app",
       "description": null
     },
     "conare-site": {
+      "name": "conare-site",
       "pushed_at": "2026-12-10T09:45:05Z",
       "homepage": "https://conare-site.vercel.app",
       "description": "CONARE website design concept (not the official site)"
     },
     "crwds-website": {
+      "name": "crwds-website",
       "pushed_at": "2026-12-10T09:45:07Z",
       "homepage": null,
       "description": null
     },
     "dl-exam-prep": {
+      "name": "dl-exam-prep",
       "pushed_at": "2026-11-13T17:34:46Z",
       "homepage": null,
       "description": null
     },
     "donbosco-south-asia": {
+      "name": "donbosco-south-asia",
       "pushed_at": "2026-11-14T05:15:48Z",
       "homepage": null,
       "description": null
     },
     "fake-news-bert": {
+      "name": "fake-news-bert",
       "pushed_at": "2026-11-13T17:36:26Z",
       "homepage": null,
       "description": null
     },
     "finledger": {
-      "pushed_at": "2026-12-10T12:56:44Z",
+      "name": "finledger",
+      "pushed_at": "2026-12-11T10:55:33Z",
       "homepage": null,
       "description": "Invoicing, bank reconciliation and GST reporting for Indian businesses"
     },
     "growth-hq": {
+      "name": "growth-hq",
       "pushed_at": "2026-12-10T09:52:11Z",
       "homepage": null,
       "description": null
     },
     "helping-hand-foundation-website": {
+      "name": "helping-hand-foundation-website",
       "pushed_at": "2026-12-10T09:45:10Z",
       "homepage": "https://hhfdemoupdated.vercel.app",
       "description": null
     },
     "helping-hands-website": {
+      "name": "helping-hands-website",
       "pushed_at": "2026-12-10T09:45:12Z",
       "homepage": "https://helpinghandshumanitydemo.vercel.app",
       "description": null
     },
     "leadpulse-analytics": {
+      "name": "leadpulse-analytics",
       "pushed_at": "2026-12-08T13:08:53Z",
       "homepage": "https://leadpulse-analytics-psi.vercel.app",
       "description": "Real-estate lead & AI (Gemini) analytics dashboard \u2013 Plausible-style"
     },
     "linkedin-visuals": {
+      "name": "linkedin-visuals",
       "pushed_at": "2026-12-10T11:06:06Z",
       "homepage": null,
       "description": null
     },
     "pipes": {
+      "name": "pipes",
       "pushed_at": "2026-06-22T20:43:56Z",
       "homepage": "https://mahanandipipes.com",
       "description": null
