@@ -13,6 +13,13 @@ const CURATED = {
     live: 'https://ngo-crm-new.vercel.app'
   },
   'conare-site': { title: 'CONARE', kind: 'CONCEPT', file: 'conare-site.tsx' },
+  'goldbot': {
+    title: 'GoldBot: Gold Trading EA and Backtester', kind: 'TRADING', file: 'GoldBotV2.mq5',
+    desc: 'A MetaTrader 5 Expert Advisor for gold (XAUUSD) and the Python backtester behind it. It waits for price to sweep the Asian-session high or low during London or New York hours, then enters at the 0.618 Fibonacci retracement once structure breaks, with a stop that steps up 0.5R at a time.',
+    pts: ['Tested 931 versions on 2020–2026 minute data with spread, commission and slippage; settings picked on 2020–23, checked on 2024–26', 'Final rules: 55 trades, profit factor 2.65 (2020–23) and 1.43 (2024–26), max drawdown 2.1% at 1% risk', '1% risk per trade, 3% daily and 8% overall loss limits, high-impact USD news filter; trades on demo only by default'],
+    stack: ['MQL5', 'MetaTrader 5', 'Python', 'pandas', 'NumPy', 'Matplotlib'],
+    live: null
+  },
   'growth-hq': {
     title: 'Growth HQ', kind: 'WEB APP', file: 'growth-hq.tsx',
     desc: 'The agency\'s content, creative and client-growth operating system: plan, produce, publish and measure content for Instagram, LinkedIn, Facebook and YouTube, and run lead generation, all in one app.',
